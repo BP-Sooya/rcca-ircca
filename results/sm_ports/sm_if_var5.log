@@ -1,0 +1,29 @@
+m=10 alpha=0.8000 ESS=0.8154 theory=1.3308
+  var ratio rho_k    : 1.339 1.312 1.321   (se 0.019 0.018 0.020 )
+  msq angle ratio a_k: 1.336 1.340 1.335   (se 0.010 0.010 0.011 )
+  n var(rho_CCA)     : 0.035 0.408 0.808   (theory 0.036 0.410 0.828 )
+m=10 alpha=0.9000 ESS=0.9510 theory=1.0729
+  var ratio rho_k    : 1.075 1.066 1.069   (se 0.008 0.008 0.008 )
+  msq angle ratio a_k: 1.071 1.074 1.072   (se 0.004 0.004 0.004 )
+  n var(rho_CCA)     : 0.035 0.408 0.808   (theory 0.036 0.410 0.828 )
+ans =
+  scalar structure containing the fields:
+    p = 5
+    m = 10
+    n = 2000
+    R = 5000
+    alpha = 0.9000
+    ESS = 0.9510
+    theory = 1.0729
+    var_ratio_rho =
+       1.0746   1.0660   1.0692
+    se_var_ratio_rho =
+       7.8738e-03   7.5267e-03   8.3737e-03
+    msq_angle_ratio =
+       1.0713   1.0741   1.0724
+    se_msq_angle_ratio =
+       4.1783e-03   4.3255e-03   4.4402e-03
+    n_var_rho_CCA =
+       0.035476   0.408356   0.807662
+    theory_n_var_rho_CCA =
+       0.036100   0.409600   0.828100

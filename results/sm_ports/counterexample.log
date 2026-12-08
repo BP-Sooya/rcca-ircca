@@ -1,0 +1,4 @@
+one update: angle(exact, normalized) = 7.05 deg, G 0.01432 vs 0.26870, F 0.72797 vs 1.25782
+limits: angle(block-MM, grid) = 0.000 deg, angle(normalized IRLS, grid) = 9.75 deg
+        F block-MM 0.62383, F normalized IRLS 1.18543, F grid 0.62383 (block-MM iterations 24)
+        |a_irls| before normalization 0.165

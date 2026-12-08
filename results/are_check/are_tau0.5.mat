@@ -1,0 +1,42 @@
+# Created by Octave 8.4.0, Sat Dec 05 12:40:19 2026 UTC <root@vm>
+# name: res
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 6
+# name: tau
+# type: scalar
+0.5
+
+
+# name: n
+# type: scalar
+2000
+
+
+# name: R
+# type: scalar
+4000
+
+
+# name: ratio
+# type: matrix
+# rows: 1
+# columns: 2
+ 1.1961843258160445 1.1900511327302044
+
+
+# name: se
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.0076009208724070647 0.0084705697439841146
+
+
+# name: theory
+# type: scalar
+1.1932426932522988
+
+
+
+

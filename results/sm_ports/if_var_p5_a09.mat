@@ -1,0 +1,85 @@
+# Created by Octave 8.4.0, Fri Dec 04 14:15:13 2026 UTC <root@vm>
+# name: res
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 13
+# name: p
+# type: scalar
+5
+
+
+# name: m
+# type: scalar
+10
+
+
+# name: n
+# type: scalar
+2000
+
+
+# name: R
+# type: scalar
+5000
+
+
+# name: alpha
+# type: scalar
+0.90000000000000002
+
+
+# name: ESS
+# type: scalar
+0.95099004989999902
+
+
+# name: theory
+# type: scalar
+1.072886147141467
+
+
+# name: var_ratio_rho
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0746317499065332 1.0660381830837451 1.0692030944665034
+
+
+# name: se_var_ratio_rho
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.0078737855327791675 0.007526732162093268 0.008373651148552614
+
+
+# name: msq_angle_ratio
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0712729192406116 1.0740512658743746 1.0724258571698739
+
+
+# name: se_msq_angle_ratio
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.0041783283230148001 0.0043254734889688383 0.0044402175251462778
+
+
+# name: n_var_rho_CCA
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.035475697530818577 0.40835569730428434 0.80766155110588322
+
+
+# name: theory_n_var_rho_CCA
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.036099999999999979 0.40960000000000002 0.82810000000000006
+
+
+
+

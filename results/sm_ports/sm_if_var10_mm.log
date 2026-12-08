@@ -1,0 +1,32 @@
+m=20 alpha=0.8976 ESS=0.9000 theory=1.1348
+  var ratio rho_k    : 1.141 1.136 1.114   (se 0.011 0.011 0.010 )
+  msq angle ratio a_k: 1.135 1.141 1.144   (se 0.004 0.004 0.004 )
+  n var(rho_CCA)     : 0.035 0.389 0.798   (theory 0.036 0.410 0.828 )
+n=  500 random     eps=0.0  angle a   2.7   7.1  12.8  angle b   2.7   6.9  13.7  ratio 1.003 1.010 1.033
+n=  500 random     eps=0.1  angle a   4.8   9.0  14.2  angle b   4.6   9.0  14.5  ratio 1.005 1.019 1.028
+n=  500 random     eps=0.2  angle a   6.5  10.9  18.0  angle b   6.4  10.5  16.6  ratio 1.012 1.013 1.066
+n=  500 random     eps=0.3  angle a   8.1  12.2  20.5  angle b   7.9  12.6  19.2  ratio 1.017 1.024 1.046
+n=  500 random     eps=0.4  angle a  11.6  17.1  24.6  angle b  11.4  17.0  24.0  ratio 1.021 1.036 1.111
+n=  500 systematic eps=0.0  angle a   2.7   7.1  12.8  angle b   2.7   6.9  13.7  ratio 1.003 1.010 1.033
+n=  500 systematic eps=0.1  angle a   4.6   8.8  15.3  angle b   4.6   8.9  15.9  ratio 1.004 1.017 1.039
+n=  500 systematic eps=0.2  angle a   6.2  11.4  32.6  angle b   6.2  11.6  32.9  ratio 1.004 1.017 1.105
+n=  500 systematic eps=0.3  angle a   8.6  16.2  67.9  angle b   8.7  16.4  68.2  ratio 1.005 1.029 1.387
+n=  500 systematic eps=0.4  angle a  12.1  47.3  80.9  angle b  11.9  47.2  82.1  ratio 1.029 1.105 1.854
+n= 5000 random     eps=0.0  angle a   0.9   2.2   4.1  angle b   0.9   2.2   3.8  ratio 1.000 1.000 1.003
+n= 5000 random     eps=0.1  angle a   1.4   2.8   4.4  angle b   1.4   2.7   4.2  ratio 1.001 1.002 1.007
+n= 5000 random     eps=0.2  angle a   2.0   3.3   4.9  angle b   2.1   3.4   4.9  ratio 1.003 0.999 1.003
+n= 5000 random     eps=0.3  angle a   2.6   4.0   6.0  angle b   2.6   4.0   5.9  ratio 1.001 1.001 1.013
+n= 5000 random     eps=0.4  angle a   3.4   5.0   6.8  angle b   3.4   4.9   6.4  ratio 1.001 1.006 1.011
+n= 5000 systematic eps=0.0  angle a   0.9   2.2   4.1  angle b   0.9   2.2   3.8  ratio 1.000 1.000 1.003
+n= 5000 systematic eps=0.1  angle a   1.4   2.7   4.6  angle b   1.4   2.8   4.8  ratio 1.001 1.001 1.002
+n= 5000 systematic eps=0.2  angle a   1.9   3.3  10.0  angle b   1.9   3.4   9.8  ratio 1.000 1.004 1.009
+n= 5000 systematic eps=0.3  angle a   2.7   5.0  82.6  angle b   2.7   4.8  82.8  ratio 1.001 1.001 1.290
+n= 5000 systematic eps=0.4  angle a   3.6  46.6  87.6  angle b   3.6  46.4  87.7  ratio 1.002 1.032 1.945
+ans =
+  1x20 struct array containing the fields:
+    n
+    type
+    eps
+    angle_a
+    angle_b
+    rho_ratio

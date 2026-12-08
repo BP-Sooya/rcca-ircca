@@ -1,0 +1,924 @@
+# Created by Octave 8.4.0, Fri Dec 04 14:15:22 2026 UTC <root@vm>
+# name: res
+# type: struct
+# ndims: 2
+ 1 20
+# length: 6
+# name: n
+# type: cell
+# rows: 1
+# columns: 20
+# name: <cell-element>
+# type: scalar
+500
+
+
+
+# name: <cell-element>
+# type: scalar
+500
+
+
+
+# name: <cell-element>
+# type: scalar
+500
+
+
+
+# name: <cell-element>
+# type: scalar
+500
+
+
+
+# name: <cell-element>
+# type: scalar
+500
+
+
+
+# name: <cell-element>
+# type: scalar
+500
+
+
+
+# name: <cell-element>
+# type: scalar
+500
+
+
+
+# name: <cell-element>
+# type: scalar
+500
+
+
+
+# name: <cell-element>
+# type: scalar
+500
+
+
+
+# name: <cell-element>
+# type: scalar
+500
+
+
+
+# name: <cell-element>
+# type: scalar
+5000
+
+
+
+# name: <cell-element>
+# type: scalar
+5000
+
+
+
+# name: <cell-element>
+# type: scalar
+5000
+
+
+
+# name: <cell-element>
+# type: scalar
+5000
+
+
+
+# name: <cell-element>
+# type: scalar
+5000
+
+
+
+# name: <cell-element>
+# type: scalar
+5000
+
+
+
+# name: <cell-element>
+# type: scalar
+5000
+
+
+
+# name: <cell-element>
+# type: scalar
+5000
+
+
+
+# name: <cell-element>
+# type: scalar
+5000
+
+
+
+# name: <cell-element>
+# type: scalar
+5000
+
+
+
+
+
+# name: type
+# type: cell
+# rows: 1
+# columns: 20
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+random
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+random
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+random
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+random
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+random
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+systematic
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+systematic
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+systematic
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+systematic
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+systematic
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+random
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+random
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+random
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+random
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+random
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+systematic
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+systematic
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+systematic
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+systematic
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+systematic
+
+
+
+
+
+# name: eps
+# type: cell
+# rows: 1
+# columns: 20
+# name: <cell-element>
+# type: scalar
+0
+
+
+
+# name: <cell-element>
+# type: scalar
+0.10000000000000001
+
+
+
+# name: <cell-element>
+# type: scalar
+0.20000000000000001
+
+
+
+# name: <cell-element>
+# type: scalar
+0.30000000000000004
+
+
+
+# name: <cell-element>
+# type: scalar
+0.40000000000000002
+
+
+
+# name: <cell-element>
+# type: scalar
+0
+
+
+
+# name: <cell-element>
+# type: scalar
+0.10000000000000001
+
+
+
+# name: <cell-element>
+# type: scalar
+0.20000000000000001
+
+
+
+# name: <cell-element>
+# type: scalar
+0.30000000000000004
+
+
+
+# name: <cell-element>
+# type: scalar
+0.40000000000000002
+
+
+
+# name: <cell-element>
+# type: scalar
+0
+
+
+
+# name: <cell-element>
+# type: scalar
+0.10000000000000001
+
+
+
+# name: <cell-element>
+# type: scalar
+0.20000000000000001
+
+
+
+# name: <cell-element>
+# type: scalar
+0.30000000000000004
+
+
+
+# name: <cell-element>
+# type: scalar
+0.40000000000000002
+
+
+
+# name: <cell-element>
+# type: scalar
+0
+
+
+
+# name: <cell-element>
+# type: scalar
+0.10000000000000001
+
+
+
+# name: <cell-element>
+# type: scalar
+0.20000000000000001
+
+
+
+# name: <cell-element>
+# type: scalar
+0.30000000000000004
+
+
+
+# name: <cell-element>
+# type: scalar
+0.40000000000000002
+
+
+
+
+
+# name: angle_a
+# type: cell
+# rows: 1
+# columns: 20
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 2.7382572324269017 7.0883483037132962 12.803621211560596
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 4.7614279454833826 8.9561192511517831 14.1745281290059
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 6.4639760072082773 10.913713783963724 18.022691372691565
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 8.0565028104878866 12.21688491214546 20.453380733583451
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 11.578744262976681 17.053071047126231 24.638023745327192
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 2.7382572324269017 7.0883483037132962 12.803621211560596
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 4.6218192241267033 8.8465301874335935 15.252677770283956
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 6.1883185575426447 11.377426259418689 32.610794784300438
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 8.6416402534639083 16.203043369789501 67.9307866288664
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 12.057143349690971 47.328849172668107 80.893986558533527
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.86648048522775456 2.1860723008097391 4.0908703605712216
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.4206085406515765 2.8095564185604527 4.3864472215919861
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 2.0213593202722997 3.2615533966068257 4.9347463535956404
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 2.6276176669034181 3.9948684790066635 5.9767731750890132
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 3.3973387521777965 5.0463600943118108 6.7814574060697046
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.86648048522775456 2.1860723008097391 4.0908703605712216
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.4214103878488575 2.7266043052437614 4.6480579462148137
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.9022304515536532 3.3250372655601876 9.9544600910866112
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 2.7004075847833695 4.9924243661089145 82.632280518521469
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 3.6018415839066749 46.55848788732861 87.553311953874854
+
+
+
+
+
+# name: angle_b
+# type: cell
+# rows: 1
+# columns: 20
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 2.7146623124438145 6.8648711944553122 13.690422254596172
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 4.6421327245068236 8.9738320830561129 14.510411304992422
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 6.3771218976400528 10.544314907467191 16.589320684505378
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 7.9197998877368718 12.628508513400554 19.182004163961512
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 11.376645925953436 17.009842602843662 23.976486574590453
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 2.7146623124438145 6.8648711944553122 13.690422254596172
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 4.5905020774175398 8.871514899712535 15.948999501489341
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 6.1711321184057457 11.559402299041444 32.880452869250981
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 8.7109522190934872 16.396800947758653 68.214340034478695
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 11.939249186560451 47.189732419634694 82.113892755457158
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.88078528447167903 2.1980208750372698 3.8231791458223507
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.3520343961055548 2.704809626290535 4.1882344520802794
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 2.105591765326436 3.3826803635583467 4.8659984756376193
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 2.6285829422588303 3.976321122349566 5.864199853441538
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 3.3933764335203795 4.8530331584106401 6.4459661136382245
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.88078528447167903 2.1980208750372698 3.8231791458223507
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.430080801406258 2.8193862533445557 4.7744570042363872
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.8806354829430103 3.3701253733282472 9.8058028418087932
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 2.6684254253341693 4.7855865182075528 82.760513095986738
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 3.6091433954057641 46.391217981194558 87.681070471923974
+
+
+
+
+
+# name: rho_ratio
+# type: cell
+# rows: 1
+# columns: 20
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0028387303421176 1.0100791689780366 1.0327390980724291
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0045207805475085 1.0186970218815405 1.0280726700285312
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0117885738846146 1.0126969439717499 1.066175837203492
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0169813443067131 1.0242382939950254 1.0457936733752797
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0205640296547691 1.0355200514332521 1.1111900693402905
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0028387303421176 1.0100791689780366 1.0327390980724291
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0040477515644985 1.0174039893079625 1.0391760236245156
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0044534741336038 1.0171021886336544 1.1048882858275473
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0045218030559435 1.0291560046324866 1.3867406384737269
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.029422952740326 1.1047690277410664 1.8537188621638656
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0002610582778029 0.99979858499354801 1.002607068005859
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0009775037247097 1.0024159291518961 1.0073460303792405
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0025117073312577 0.99931699949499386 1.00346732480213
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0007122061185474 1.0006631193616706 1.0131380356204183
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0005642228398379 1.0058999658870662 1.0112781478962867
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0002610582778029 0.99979858499354801 1.002607068005859
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0009963003784974 1.0009010890378016 1.0021247113958505
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.99962755899233269 1.0037108225869782 1.0088799704054521
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0008615918221959 1.0011588061275098 1.2901390468697576
+
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.0015665795813036 1.0315997715222796 1.9450083823356139
+
+
+
+
+
+
+
