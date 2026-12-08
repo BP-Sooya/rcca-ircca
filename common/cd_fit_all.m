@@ -6,7 +6,7 @@ function [est, ex] = cd_fit_all(Zf, Zs, p, K, alpha, tau, seed, rar_maxp, do_cca
 %   method failed or was skipped; ccaPP only if do_ccapp, default true, fitted on Zs like FMCD/S/MM); robust = true means the MAD variates are scaled by 1.4826*MAD, else by the SD.
 %   ex (optional): the starts ex.S = {mu, Sigma} (Rocke S) and ex.F = {mu, Sigma} (FMCD), empty if failed,
 %   and ex.time, the computing time in seconds of each method (RCCA: Algorithm 1 only, without the start).
-%   Used by expC_b0 (tables of the paper).
+%   Used by cd_run (tables of the paper).
 if nargin < 8 || isempty(rar_maxp), rar_maxp = 10; end
 if nargin < 9 || isempty(do_ccapp), do_ccapp = true; end
 est = cell(1, 10);  ex = struct('S', {{}}, 'F', {{}}, 'time', nan(1, 10));

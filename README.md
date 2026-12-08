@@ -34,7 +34,7 @@ point-mass contamination in about a minute.
 * R with the packages `rrcov` (S and MM estimators, and the default S start of RCCA) and `ccaPP`
   (projection-pursuit CCA). MATLAB calls `r/fit_R.R` through `Rscript`, which must be on the PATH.
   RCCA with `opts.start = 'FMCD'` needs no R.
-* In Octave, add `misc/octave_shim` to the path. Octave has no `RandStream`, and the shim seeds
+* In Octave, add `octave_shim` to the path. Octave has no `RandStream`, and the shim seeds
   `rand` and `randn` instead, so Octave and MATLAB runs draw different replicates.
 
 The results in `results/` were computed in GNU Octave 8.4 and R on a shared cloud machine.
@@ -45,53 +45,54 @@ The results in `results/` were computed in GNU Octave 8.4 and R on a shared clou
 |---|---|
 | `common/` | RCCA fixed point (`rcca_fit`), IRCCA iterations (`ircca_v2`, `solve_eq_trs`, `gk_corr`), competitors (`fmcd_scatter`, `rar_lts`, `irmad_fit`, `r_fit`), change-detection protocol (`cd_fit_all`), helpers |
 | `r/` | `fit_R.R`: S (Rocke), MM, ccaPP with Spearman and M association |
-| `expA/` | simulations |
-| `expC/` | change detection |
-| `expD/` | digits with mismatched pairs, including the data file `optdigits_tes.csv` |
-| `figs/` | simulation figures |
-| `misc/` | numerical checks of the theory |
-| `results/` | saved results used in the paper |
+| `simulation/` | simulations of section 6.1 and section SM11, with their figures |
+| `change_detection/` | change detection, section 6.2.1 and section SM12 |
+| `digits/` | digits with mismatched pairs, section 6.2.2 and section SM13, including the data file `optdigits_tes.csv` |
+| `theory_checks/` | numerical checks of the theory, section SM10 |
+| `octave_shim/` | `RandStream` replacement, for GNU Octave only |
+| `results/` | saved results used in the paper, one folder per experiment with the same name |
 
 ## Reproducing the paper
 
-Run the commands from the repository root unless stated otherwise. The scripts do not create their output
-folders, so first create `figures`, `figures/cd`, `tables` and the `results/...` folders you write to.
+Run the commands from the repository root unless stated otherwise. A rerun writes to a new folder `out/`,
+so the saved results in `results/` are not overwritten. The figure and table scripts read the saved results.
+The scripts do not create their output folders, so first create `out/...`, `figures`, `figures/cd` and `tables`.
 
 ### Simulations, Figures 1 and 2, Figures SM2 and SM3, Table SM3
 
-`expA/expA_settings.m` lists the design. The paper uses settings 1 to 12 (d_x = d_y = 10,
+`simulation/sim_settings.m` lists the design. The paper uses settings 1 to 12 (d_x = d_y = 10,
 n = 500, 2000, 5000), 25 to 28 (two nonzero correlations), 33 to 37 (d_x = d_y = 20) and 38 to 43
 (further contamination levels). The remaining settings, with d_x = d_y = 50, were not run.
 
 ```matlab
-addpath common expA
+addpath common simulation
 % 100 replicates per setting, 10 per task, so setting si is tasks 10*(si-1)+1 to 10*si
 for si = [1:12 25:28 33:43]
-    for c = 1:10, expA_run(10*(si-1) + c, 'results/expA', 100, 10); end
+    for c = 1:10, sim_run(10*(si-1) + c, 'out/simulation', 100, 10); end
 end
-expA_collect('results/expA', 'results/expA/expA_summary_all.csv')
-cd figs
-fig_sim('../results/expA_final/expA_summary_all.csv', '../figures')        % Figures 1 and 2
-fig_sim_perk('../results/expA_final/expA_summary_all.csv', '../figures')   % Figures SM2 and SM3
+sim_collect('out/simulation', 'out/simulation/sim_summary.csv')
+cd simulation
+fig_sim('../results/simulation/sim_summary.csv', '../figures')        % Figures 1 and 2
+fig_sim_perk('../results/simulation/sim_summary.csv', '../figures')   % Figures SM2 and SM3
 ```
 
-`results/expA_final/expA_summary_all.csv` is the summary behind the figures. It was made with this
+`results/simulation/sim_summary.csv` is the summary behind the figures. It was made with this
 code. A few replicates were rerun during the original run, after transient failures of ccaPP in R
 and after a fix to `rar_lts.m`, so a fresh run reproduces it up to the random-number caveats below.
-`expA/expA_tables.m` writes Table SM3 from the same summary.
+`simulation/sim_table.m` writes Table SM3 from the same summary.
 
 ### Other starts and tuning choices, section SM11.2, Figures SM4 and SM5
 
 ```matlab
-addpath common expA
-expA_start_cmp(si, 1:100, fn)    % RCCA and IRCCA from the S and the FMCD start
-expA_alt(si, 1:100, fn)          % 95% effective sample size and tau = 0.1
-expA_start_cov(si, 1:100, fn)    % RCCA from the sample mean and covariance
-expA_start_cov_table('results/expA_startcov', 'startcov_summary.csv')
-cd figs, fig_sim_alt('../results/expA_alt', '../figures')
+addpath common simulation
+sim_start_cmp(si, 1:100, fn)    % RCCA and IRCCA from the S and the FMCD start
+sim_alpha_tau(si, 1:100, fn)    % 95% effective sample size and tau = 0.1
+sim_start_cov(si, 1:100, fn)    % RCCA from the sample mean and covariance
+sim_start_cov_table('results/sim_start_cov', 'out/startcov_summary.csv')
+cd simulation, fig_sim_alt('../results/sim_alpha_tau', '../figures')
 ```
 
-Results: `results/expA_startcmp`, `results/expA_alt`, `results/expA_startcov`.
+Results: `results/sim_start_cmp`, `results/sim_alpha_tau`, `results/sim_start_cov`.
 
 ### Change detection, section 6.2.1, Figures 3 and 4, Tables SM4 to SM7
 
@@ -105,40 +106,39 @@ The images are not redistributed here. Put them in a folder `data` with this lay
 * `data/zenodo_cd`: the seven `.mat` scenes of the Heterogeneous/Homogeneous Change Detection dataset,
   https://doi.org/10.5281/zenodo.8269855.
 
-The pixels used for fitting are fixed by the index files in `expC/cd_subsample_idx`.
+The pixels used for fitting are fixed by the index files in `change_detection/cd_subsample_idx`.
 
 ```matlab
-addpath common expC
-for s = expC_scenes()
-    expC_b0(s{1}, 'data', 'results/expC_b0');              % all methods except ccaPP
-    expC_ccapp_b0(s{1}, 'data', 'results/expC_ccapp_v2');  % ccaPP
-    expC_sub20k(s{1}, 'data', 'results/expC_sub20k');      % RCCA and IRCCA on the 20000-pixel subsample
+addpath common change_detection
+for s = cd_scenes()
+    cd_run(s{1}, 'data', 'out/change_detection');              % all methods except ccaPP
+    cd_run_ccapp(s{1}, 'data', 'out/change_detection_ccapp');  % ccaPP
+    cd_sub20k(s{1}, 'data', 'out/change_detection_sub20k');    % RCCA and IRCCA on the 20000-pixel subsample
 end
-expC_tables('results/expC_b0', 'results/expC_ccapp_v2', 'tables')                 % Tables SM5 and SM7
-expC_sub20k_table('results/expC_sub20k', 'results/expC_b0', 'tables')             % Table SM6
-cd_figure('Canada_L8', 'data', 'results/expC_b0', 'figures/cd', {'CCA','IR-MAD','FMCD','S','MM', ...
-          'RAR-LTS','ccaPP-S','ccaPP-M','RCCA','IRCCA'}, [3 2 1], 3, 'results/expC_ccapp_v2')   % Figures 3 and 4
+cd_tables('results/change_detection', 'results/change_detection_ccapp', 'tables')        % Tables SM5 and SM7
+cd_sub20k_table('results/change_detection_sub20k', 'results/change_detection', 'tables')  % Table SM6
+cd_figure('Canada_L8', 'data', 'results/change_detection', 'figures/cd', {'CCA','IR-MAD','FMCD','S','MM', ...
+          'RAR-LTS','ccaPP-S','ccaPP-M','RCCA','IRCCA'}, [3 2 1], 3, 'results/change_detection_ccapp')   % Figures 3 and 4
 ```
 
 ### Digits with mismatched pairs, section 6.2.2, Figure 5, Table 1, Table SM8
 
 The data are the test set `optdigits.tes` of the UCI Optical Recognition of Handwritten Digits
-dataset, https://doi.org/10.24432/C50P49 (CC BY 4.0), included as `expD/optdigits_tes.csv`.
+dataset, https://doi.org/10.24432/C50P49 (CC BY 4.0), included as `digits/optdigits_tes.csv`.
 
 ```matlab
-addpath common expD
-for e = [0 0.1 0.2 0.3], expD_run2(e, 100, sprintf('results/expD2/expD2_eps%.2f.mat', e)); end
-expD_tables('results/expD2', 'results/expD2')                    % Table 1 and Table SM8
-fig_digits_pairs('expD/optdigits_tes.csv', 'figures/digits_pair')  % Figure 5
+addpath common digits
+for e = [0 0.1 0.2 0.3], digits_run(e, 100, sprintf('out/digits/digits_eps%.2f.mat', e)); end
+digits_tables('results/digits', 'tables')                         % Table 1 and Table SM8
+fig_digits_pairs('digits/optdigits_tes.csv', 'figures/digits_pair')  % Figure 5
 ```
 
 ### Numerical checks of the theory, section SM10
 
-These need no toolbox and run in a few minutes. Results are in `results/sm_ports` and
-`results/are_check`.
+These need no toolbox and run in a few minutes. Results are in `results/theory_checks`.
 
 ```matlab
-addpath misc
+addpath theory_checks
 counterexample_normalize();                                 % SM10.1
 if_check('sc', 0.9, 200000, 'if_sc.mat');                   % SM10.2, sensitivity curves
 if_check('var', 5, 2000, 5000, 0.8, 'if_var_p5_a08.mat');   % SM10.2, variance ratios
@@ -155,7 +155,7 @@ sm_tables('.');
 The simulated data are generated with a fixed seed for each replicate. The S, MM and ccaPP fits in R
 draw random subsamples, and `r/fit_R.R` resets the R generator to the seed in the environment variable
 `RCCA_R_SEED`, default 20261203, before each fit. Four sets of results were computed before this seed
-was added: `results/expA_final`, `results/expA_startcmp`, `results/expA_alt` and `results/expC_b0`.
+was added: `results/simulation`, `results/sim_start_cmp`, `results/sim_alpha_tau` and `results/change_detection`.
 Rerunning them uses the same data and gives the same estimates in most settings. Where the S estimate
 is close to failing, mainly under point-mass contamination at h = 20%, the subsamples can change which
 solution S reaches, and with it S, MM, and RCCA and IRCCA started from S. In that setting the mean
